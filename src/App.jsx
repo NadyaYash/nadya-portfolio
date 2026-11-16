@@ -430,6 +430,7 @@ const copy = {
     heroStatsLabel: "Own products",
     heroStatApps: "Apps",
     heroStatDownloads: "App downloads",
+    heroStatRatings: "ratings",
     heroStatGarmin: "Watch faces",
     heroProofLabel: "Usually involved in",
     productFocusAreasLabel: "Product focus areas",
@@ -546,6 +547,7 @@ const copy = {
     heroStatsLabel: "Eigene Produkte",
     heroStatApps: "Apps",
     heroStatDownloads: "App-Downloads",
+    heroStatRatings: "Bewertungen",
     heroStatGarmin: "Zifferblätter",
     heroProofLabel: "Typischerweise dabei bei",
     productFocusAreasLabel: "Produkt-Schwerpunkte",
@@ -4136,30 +4138,11 @@ function GameSupportPage({ game, locale, strings }) {
 }
 
 function HeroStats({ strings, locale }) {
-  const [downloads, setDownloads] = useState(31400);
-
-  useEffect(() => {
-    const controller = new AbortController();
-    fetch("https://ratings.lukichev.biz/", { signal: controller.signal, credentials: "omit" })
-      .then((response) => {
-        if (!response.ok) throw new Error("Downloads unavailable");
-        return response.json();
-      })
-      .then((data) => {
-        const floor = data?.downloads?.floor;
-        if (Number.isSafeInteger(floor) && floor > 0) setDownloads(floor);
-      })
-      .catch(() => {
-        // Keep the last verified total when the service is unavailable.
-      });
-    return () => controller.abort();
-  }, []);
-
   const numberLocale = locale === "de" ? "de-DE" : "en-US";
   const stats = [
     // Shared mobile app catalog; browser projects are not part of this portfolio.
     { value: 34, label: strings.heroStatApps },
-    { value: `${downloads.toLocaleString(numberLocale)}+`, label: strings.heroStatDownloads },
+    { value: `${(33400).toLocaleString(numberLocale)}+`, label: strings.heroStatDownloads, liveDownloads: true },
     { value: garminCatalog.entries.filter((app) => app.type === "watch-face").length, label: strings.heroStatGarmin },
   ];
 
@@ -4170,7 +4153,18 @@ function HeroStats({ strings, locale }) {
       {stats.map((stat) => (
         <div className="hero-stat" key={stat.label}>
           <dt>{stat.label}</dt>
-          <dd>{stat.value}</dd>
+          {stat.liveDownloads ? (
+            <>
+              <dd data-app-downloads="" data-locale={numberLocale}>{stat.value}</dd>
+              <dd className="hero-stat-sub">
+                <span className="hero-stat-star" aria-hidden="true">★</span>{" "}
+                <span data-app-ratings="rating">4.7</span> ·{" "}
+                <span data-app-ratings="count" data-locale={numberLocale}>473</span> {strings.heroStatRatings}
+              </dd>
+            </>
+          ) : (
+            <dd>{stat.value}</dd>
+          )}
         </div>
       ))}
       </dl>

@@ -3347,6 +3347,17 @@ p {
 }
 
 
+.hero-stat .hero-stat-sub {
+  color: #5c666d;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.hero-stat-star {
+  color: #b77913;
+}
+
+
 .watch-face-rating {
   display: inline-flex;
   align-items: center;

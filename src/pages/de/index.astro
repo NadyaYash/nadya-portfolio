@@ -6,6 +6,6 @@ const path = "/de";
 const seo = getPageSeo(path);
 ---
 
-<BaseLayout title={seo.title} description={seo.description} canonicalPath={path} image={seo.image} jsonLd={seo.jsonLd} lang="de">
+<BaseLayout title={seo.title} description={seo.description} canonicalPath={path} image={seo.image} jsonLd={seo.jsonLd} includeHeroStatsWidget lang="de">
   <App initialPath={path} client:load />
 </BaseLayout>

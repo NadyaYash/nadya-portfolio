@@ -9,6 +9,7 @@ const {
   jsonLd = null,
   lang = "en",
   includeRatingsWidget = false,
+  includeHeroStatsWidget = false,
 } = Astro.props;
 
 const site = Astro.site || new URL("https://nadzeyayashchuk.com");
@@ -51,7 +52,6 @@ const alternateUrls = Object.entries(getAlternatePaths(canonicalPath)).map(([loc
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
     {jsonLd ? <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} /> : null}
-    {includeRatingsWidget ? <script src="https://ratings.lukichev.biz/widget.js" defer></script> : null}
     {includeRatingsWidget ? (
       <script is:inline>
         {`(() => {
@@ -140,5 +140,8 @@ const alternateUrls = Object.entries(getAlternatePaths(canonicalPath)).map(([loc
   </head>
   <body>
     <slot />
+    {includeRatingsWidget || includeHeroStatsWidget ? (
+      <script is:inline src="https://ratings.lukichev.biz/widget.js?v=2" defer></script>
+    ) : null}
   </body>
 </html>
