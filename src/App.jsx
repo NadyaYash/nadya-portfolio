@@ -1,3 +1,9 @@
+import easylogForGymIcon from "./assets/easylog-for-gym-icon.jpg";
+import easylogForGymScreen01 from "./assets/easylog-for-gym-screen-01.jpg";
+import easylogForGymScreen02 from "./assets/easylog-for-gym-screen-02.jpg";
+import easylogForGymScreen03 from "./assets/easylog-for-gym-screen-03.jpg";
+import easylogForGymScreen04 from "./assets/easylog-for-gym-screen-04.jpg";
+import easylogForGymScreen05 from "./assets/easylog-for-gym-screen-05.jpg";
 import garminCatalog from "./data/garmin.json";
 import foldBreakerIcon from "./assets/fold-breaker-icon.png";
 import foldBreakerScreen1 from "./assets/fold-breaker-screen-1.png";
@@ -632,6 +638,7 @@ const copy = {
 
 const localizedCategoryMap = {
   de: {
+    "Workout log": "Trainingstagebuch",
     "Puzzle game": "Puzzlespiel",
     "Word game": "Wortspiel",
     "Kids math app": "Kinder-Mathe-App",
@@ -1047,6 +1054,34 @@ const getFirstSentence = (text) => {
 };
 
 export const storeLaunches = [
+  {
+    title: "EasyLog for Gym",
+    slug: "easylog-for-gym",
+    category: "Workout log",
+    period: "2026",
+    icon: easylogForGymIcon,
+    note: "Product Owner & Publisher",
+    summary: "A workout notebook for iPhone and Apple Watch: log sets from your wrist, start from your previous weights, and organize programs across multiple gyms. Your training log stays on your devices.",
+    cardSummary: "Workout logging on iPhone and Apple Watch, with previous weights, personal programs, and multiple gyms.",
+    impact: [
+      "Published an iPhone and Apple Watch workout log with standalone watch logging, Live Activities, and Apple Health integration.",
+      "Free workout logging with optional Pro history, editing, and PDF or text exports."
+    ],
+    images: [
+      { src: easylogForGymScreen01, alt: "EasyLog for Gym: log a set on Apple Watch." },
+      { src: easylogForGymScreen02, alt: "EasyLog for Gym: start with weights from your previous workout." },
+      { src: easylogForGymScreen03, alt: "EasyLog for Gym: follow the current workout." },
+      { src: easylogForGymScreen04, alt: "EasyLog for Gym: organize personal training programs." },
+      { src: easylogForGymScreen05, alt: "EasyLog for Gym: review workout history." },
+    ],
+    links: [
+      { label: "Web", href: "https://easygymlog.com/" },
+      { label: "App Store", href: "https://apps.apple.com/us/app/easylog-for-gym/id6823906120" },
+      { label: "Privacy Policy", href: "https://easygymlog.com/privacy/" },
+      { label: "Terms of Use", href: "https://easygymlog.com/terms/" },
+    ],
+  },
+
   {
     title: "Sawmill Planner",
     slug: "sawmill-planner",
@@ -4141,7 +4176,7 @@ function HeroStats({ strings, locale }) {
   const numberLocale = locale === "de" ? "de-DE" : "en-US";
   const stats = [
     // Shared mobile app catalog; browser projects are not part of this portfolio.
-    { value: 34, label: strings.heroStatApps },
+    { value: 35, label: strings.heroStatApps },
     { value: `${(33400).toLocaleString(numberLocale)}+`, label: strings.heroStatDownloads, liveDownloads: true },
     { value: garminCatalog.entries.filter((app) => app.type === "watch-face").length, label: strings.heroStatGarmin },
   ];
