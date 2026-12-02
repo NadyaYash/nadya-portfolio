@@ -1,3 +1,4 @@
+import appStoreCatalog from "./data/app-stores.json";
 import easylogForGymIcon from "./assets/easylog-for-gym-icon.jpg";
 import easylogForGymScreen01 from "./assets/easylog-for-gym-screen-01.jpg";
 import easylogForGymScreen02 from "./assets/easylog-for-gym-screen-02.jpg";
@@ -370,6 +371,30 @@ const foldBreakerGame = {
 };
 
 export const gameLandings = [gameLanding, wordSpinGame, tapMeArrowsFreedomGame, foldBreakerGame];
+gameLandings.forEach((game) => refreshStorePresentation(game, "title"));
+
+function refreshStorePresentation(entity, nameField) {
+  const links = [...(entity.links || []), ...(entity.storeLinks || [])];
+  const appleId = links.map((link) => link.href.match(/apps\.apple\.com.*\/id(\d+)/)?.[1]).find(Boolean);
+  const packageId = links.map((link) => link.href.match(/play\.google\.com\/store\/apps\/details\?id=([^&]+)/)?.[1]).find(Boolean);
+  const listing = appStoreCatalog.entries[appleId] ||
+    Object.values(appStoreCatalog.entries).find((entry) => packageId && entry.bundleId === packageId);
+  if (!listing) return;
+  // Names may change in stores; existing portfolio URLs must remain stable.
+  entity.slug ||= entity[nameField].toLowerCase().replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  entity[nameField] = listing.title;
+  entity.icon = listing.icon;
+  entity.images = listing.images;
+  if (entity.backdropImages) entity.backdropImages = listing.images.slice(0, 3);
+  const storeLinks = entity.storeLinks || entity.links;
+  if (listing.id) {
+    const appleLink = storeLinks.find((link) => link.label === "App Store");
+    if (appleLink) appleLink.href = listing.storeUrl;
+    else storeLinks.push({ label: "App Store", href: listing.storeUrl });
+  }
+}
+
 
 const helpAreas = [
   {
@@ -1791,6 +1816,7 @@ export const storeLaunches = [
   },
 ];
 
+storeLaunches.forEach((app) => refreshStorePresentation(app, "title"));
 
 export const projects = [
   {
@@ -2060,6 +2086,8 @@ export const projects = [
     },
   },
 ];
+
+projects.forEach((project) => refreshStorePresentation(project, "name"));
 
 const proofPoints = ["Mobile apps", "SaaS", "Web products", "Launch work", "Growth loops"];
 
@@ -4178,7 +4206,7 @@ function HeroStats({ strings, locale }) {
     // Shared mobile app catalog; browser projects are not part of this portfolio.
     { value: 35, label: strings.heroStatApps },
     { value: `${(33400).toLocaleString(numberLocale)}+`, label: strings.heroStatDownloads, liveDownloads: true },
-    { value: garminCatalog.entries.filter((app) => app.type === "watch-face").length, label: strings.heroStatGarmin },
+    { value: "100+", label: strings.heroStatGarmin },
   ];
 
   return (

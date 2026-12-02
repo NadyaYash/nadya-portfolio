@@ -1,0 +1,1080 @@
+{
+  "syncedAt": "2026-12-02T07:31:37.066191+00:00",
+  "entries": {
+    "6751572041": {
+      "id": "6751572041",
+      "bundleId": "com.Enidev.PuzzleFree",
+      "title": "Jigsaw Puzzles by PuzzleFree",
+      "storeUrl": "https://apps.apple.com/us/app/jigsaw-puzzles-by-puzzlefree/id6751572041",
+      "icon": "/app-stores/6751572041-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6751572041-screen-01.jpg",
+          "alt": "Jigsaw Puzzles by PuzzleFree — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6751572041-screen-02.jpg",
+          "alt": "Jigsaw Puzzles by PuzzleFree — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6751572041-screen-03.jpg",
+          "alt": "Jigsaw Puzzles by PuzzleFree — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6751572041-screen-04.jpg",
+          "alt": "Jigsaw Puzzles by PuzzleFree — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6751572041-screen-05.jpg",
+          "alt": "Jigsaw Puzzles by PuzzleFree — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6751572041-screen-06.jpg",
+          "alt": "Jigsaw Puzzles by PuzzleFree — App Store screenshot 6"
+        },
+        {
+          "src": "/app-stores/6751572041-screen-07.jpg",
+          "alt": "Jigsaw Puzzles by PuzzleFree — App Store screenshot 7"
+        },
+        {
+          "src": "/app-stores/6751572041-screen-08.jpg",
+          "alt": "Jigsaw Puzzles by PuzzleFree — App Store screenshot 8"
+        },
+        {
+          "src": "/app-stores/6751572041-screen-09.jpg",
+          "alt": "Jigsaw Puzzles by PuzzleFree — App Store screenshot 9"
+        },
+        {
+          "src": "/app-stores/6751572041-screen-10.jpg",
+          "alt": "Jigsaw Puzzles by PuzzleFree — App Store screenshot 10"
+        }
+      ]
+    },
+    "6761406530": {
+      "id": "6761406530",
+      "bundleId": "com.enidev.puzzlefreekids",
+      "title": "Kids Jigsaw Puzzles: Toddler",
+      "storeUrl": "https://apps.apple.com/us/app/kids-jigsaw-puzzles-toddler/id6761406530",
+      "icon": "/app-stores/6761406530-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6761406530-screen-01.jpg",
+          "alt": "Kids Jigsaw Puzzles: Toddler — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6761406530-screen-02.jpg",
+          "alt": "Kids Jigsaw Puzzles: Toddler — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6761406530-screen-03.jpg",
+          "alt": "Kids Jigsaw Puzzles: Toddler — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6761406530-screen-04.jpg",
+          "alt": "Kids Jigsaw Puzzles: Toddler — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6761406530-screen-05.jpg",
+          "alt": "Kids Jigsaw Puzzles: Toddler — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6761406530-screen-06.jpg",
+          "alt": "Kids Jigsaw Puzzles: Toddler — App Store screenshot 6"
+        },
+        {
+          "src": "/app-stores/6761406530-screen-07.jpg",
+          "alt": "Kids Jigsaw Puzzles: Toddler — App Store screenshot 7"
+        },
+        {
+          "src": "/app-stores/6761406530-screen-08.jpg",
+          "alt": "Kids Jigsaw Puzzles: Toddler — App Store screenshot 8"
+        }
+      ]
+    },
+    "6762732976": {
+      "id": "6762732976",
+      "bundleId": "com.enidev.flowblocks",
+      "title": "Block Puzzle: FlowBlocks",
+      "storeUrl": "https://apps.apple.com/us/app/block-puzzle-flowblocks/id6762732976",
+      "icon": "/app-stores/6762732976-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6762732976-screen-01.jpg",
+          "alt": "Block Puzzle: FlowBlocks — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6762732976-screen-02.jpg",
+          "alt": "Block Puzzle: FlowBlocks — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6762732976-screen-03.jpg",
+          "alt": "Block Puzzle: FlowBlocks — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6762732976-screen-04.jpg",
+          "alt": "Block Puzzle: FlowBlocks — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6762732976-screen-05.jpg",
+          "alt": "Block Puzzle: FlowBlocks — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6762732976-screen-06.jpg",
+          "alt": "Block Puzzle: FlowBlocks — App Store screenshot 6"
+        }
+      ]
+    },
+    "6763001039": {
+      "id": "6763001039",
+      "bundleId": "com.enidev.sudoku",
+      "title": "Sudoku: Daily Logic Puzzles",
+      "storeUrl": "https://apps.apple.com/us/app/sudoku-daily-logic-puzzles/id6763001039",
+      "icon": "/app-stores/6763001039-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6763001039-screen-01.jpg",
+          "alt": "Sudoku: Daily Logic Puzzles — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6763001039-screen-02.jpg",
+          "alt": "Sudoku: Daily Logic Puzzles — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6763001039-screen-03.jpg",
+          "alt": "Sudoku: Daily Logic Puzzles — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6763001039-screen-04.jpg",
+          "alt": "Sudoku: Daily Logic Puzzles — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6763001039-screen-05.jpg",
+          "alt": "Sudoku: Daily Logic Puzzles — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6763001039-screen-06.jpg",
+          "alt": "Sudoku: Daily Logic Puzzles — App Store screenshot 6"
+        },
+        {
+          "src": "/app-stores/6763001039-screen-07.jpg",
+          "alt": "Sudoku: Daily Logic Puzzles — App Store screenshot 7"
+        }
+      ]
+    },
+    "6763089363": {
+      "id": "6763089363",
+      "bundleId": "com.enidev.justsudoku",
+      "title": "Sudoku: Just Play",
+      "storeUrl": "https://apps.apple.com/us/app/sudoku-just-play/id6763089363",
+      "icon": "/app-stores/6763089363-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6763089363-screen-01.jpg",
+          "alt": "Sudoku: Just Play — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6763089363-screen-02.jpg",
+          "alt": "Sudoku: Just Play — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6763089363-screen-03.jpg",
+          "alt": "Sudoku: Just Play — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6763089363-screen-04.jpg",
+          "alt": "Sudoku: Just Play — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6763089363-screen-05.jpg",
+          "alt": "Sudoku: Just Play — App Store screenshot 5"
+        }
+      ]
+    },
+    "6763547636": {
+      "id": "6763547636",
+      "bundleId": "com.enidev.calcsprint",
+      "title": "Mental Math Trainer: Sprint",
+      "storeUrl": "https://apps.apple.com/us/app/mental-math-trainer-sprint/id6763547636",
+      "icon": "/app-stores/6763547636-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6763547636-screen-01.jpg",
+          "alt": "Mental Math Trainer: Sprint — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6763547636-screen-02.jpg",
+          "alt": "Mental Math Trainer: Sprint — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6763547636-screen-03.jpg",
+          "alt": "Mental Math Trainer: Sprint — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6763547636-screen-04.jpg",
+          "alt": "Mental Math Trainer: Sprint — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6763547636-screen-05.jpg",
+          "alt": "Mental Math Trainer: Sprint — App Store screenshot 5"
+        }
+      ]
+    },
+    "6764041492": {
+      "id": "6764041492",
+      "bundleId": "com.enidev.kidssudoku",
+      "title": "Kids Sudoku: Play & Collect",
+      "storeUrl": "https://apps.apple.com/us/app/kids-sudoku-play-collect/id6764041492",
+      "icon": "/app-stores/6764041492-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6764041492-screen-01.jpg",
+          "alt": "Kids Sudoku: Play & Collect — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6764041492-screen-02.jpg",
+          "alt": "Kids Sudoku: Play & Collect — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6764041492-screen-03.jpg",
+          "alt": "Kids Sudoku: Play & Collect — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6764041492-screen-04.jpg",
+          "alt": "Kids Sudoku: Play & Collect — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6764041492-screen-05.jpg",
+          "alt": "Kids Sudoku: Play & Collect — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6764041492-screen-06.jpg",
+          "alt": "Kids Sudoku: Play & Collect — App Store screenshot 6"
+        },
+        {
+          "src": "/app-stores/6764041492-screen-07.jpg",
+          "alt": "Kids Sudoku: Play & Collect — App Store screenshot 7"
+        },
+        {
+          "src": "/app-stores/6764041492-screen-08.jpg",
+          "alt": "Kids Sudoku: Play & Collect — App Store screenshot 8"
+        }
+      ]
+    },
+    "6764305398": {
+      "id": "6764305398",
+      "bundleId": "com.colorfulhearts.paintfun",
+      "title": "Kids Coloring: Colorful Hearts",
+      "storeUrl": "https://apps.apple.com/us/app/kids-coloring-colorful-hearts/id6764305398",
+      "icon": "/app-stores/6764305398-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6764305398-screen-01.jpg",
+          "alt": "Kids Coloring: Colorful Hearts — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6764305398-screen-02.jpg",
+          "alt": "Kids Coloring: Colorful Hearts — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6764305398-screen-03.jpg",
+          "alt": "Kids Coloring: Colorful Hearts — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6764305398-screen-04.jpg",
+          "alt": "Kids Coloring: Colorful Hearts — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6764305398-screen-05.jpg",
+          "alt": "Kids Coloring: Colorful Hearts — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6764305398-screen-06.jpg",
+          "alt": "Kids Coloring: Colorful Hearts — App Store screenshot 6"
+        }
+      ]
+    },
+    "6764839522": {
+      "id": "6764839522",
+      "bundleId": "com.enidev.morsecode",
+      "title": "Morse Code Translator & Signal",
+      "storeUrl": "https://apps.apple.com/us/app/morse-code-translator-signal/id6764839522",
+      "icon": "/app-stores/6764839522-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6764839522-screen-01.jpg",
+          "alt": "Morse Code Translator & Signal — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6764839522-screen-02.jpg",
+          "alt": "Morse Code Translator & Signal — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6764839522-screen-03.jpg",
+          "alt": "Morse Code Translator & Signal — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6764839522-screen-04.jpg",
+          "alt": "Morse Code Translator & Signal — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6764839522-screen-05.jpg",
+          "alt": "Morse Code Translator & Signal — App Store screenshot 5"
+        }
+      ]
+    },
+    "6765738643": {
+      "id": "6765738643",
+      "bundleId": "com.enidev.pixelcolor",
+      "title": "Pixel Paint: Color & Create",
+      "storeUrl": "https://apps.apple.com/us/app/pixel-paint-color-create/id6765738643",
+      "icon": "/app-stores/6765738643-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6765738643-screen-01.jpg",
+          "alt": "Pixel Paint: Color & Create — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6765738643-screen-02.jpg",
+          "alt": "Pixel Paint: Color & Create — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6765738643-screen-03.jpg",
+          "alt": "Pixel Paint: Color & Create — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6765738643-screen-04.jpg",
+          "alt": "Pixel Paint: Color & Create — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6765738643-screen-05.jpg",
+          "alt": "Pixel Paint: Color & Create — App Store screenshot 5"
+        }
+      ]
+    },
+    "6766010170": {
+      "id": "6766010170",
+      "bundleId": "com.enidev.beadart",
+      "title": "Bead Art: Mosaic Calm",
+      "storeUrl": "https://apps.apple.com/us/app/bead-art-mosaic-calm/id6766010170",
+      "icon": "/app-stores/6766010170-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6766010170-screen-01.jpg",
+          "alt": "Bead Art: Mosaic Calm — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6766010170-screen-02.jpg",
+          "alt": "Bead Art: Mosaic Calm — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6766010170-screen-03.jpg",
+          "alt": "Bead Art: Mosaic Calm — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6766010170-screen-04.jpg",
+          "alt": "Bead Art: Mosaic Calm — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6766010170-screen-05.jpg",
+          "alt": "Bead Art: Mosaic Calm — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6766010170-screen-06.jpg",
+          "alt": "Bead Art: Mosaic Calm — App Store screenshot 6"
+        }
+      ]
+    },
+    "6767145321": {
+      "id": "6767145321",
+      "bundleId": "com.enidev.wisehusband",
+      "title": "Wise Husband",
+      "storeUrl": "https://apps.apple.com/us/app/wise-husband/id6767145321",
+      "icon": "/app-stores/6767145321-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6767145321-screen-01.jpg",
+          "alt": "Wise Husband — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6767145321-screen-02.jpg",
+          "alt": "Wise Husband — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6767145321-screen-03.jpg",
+          "alt": "Wise Husband — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6767145321-screen-04.jpg",
+          "alt": "Wise Husband — App Store screenshot 4"
+        }
+      ]
+    },
+    "6767616413": {
+      "id": "6767616413",
+      "bundleId": "com.enidev.decibelmeter",
+      "title": "HowLoud – Decibel Meter",
+      "storeUrl": "https://apps.apple.com/us/app/howloud-decibel-meter/id6767616413",
+      "icon": "/app-stores/6767616413-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6767616413-screen-01.jpg",
+          "alt": "HowLoud – Decibel Meter — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6767616413-screen-02.jpg",
+          "alt": "HowLoud – Decibel Meter — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6767616413-screen-03.jpg",
+          "alt": "HowLoud – Decibel Meter — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6767616413-screen-04.jpg",
+          "alt": "HowLoud – Decibel Meter — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6767616413-screen-05.jpg",
+          "alt": "HowLoud – Decibel Meter — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6767616413-screen-06.jpg",
+          "alt": "HowLoud – Decibel Meter — App Store screenshot 6"
+        }
+      ]
+    },
+    "6769050447": {
+      "id": "6769050447",
+      "bundleId": "com.enidev.goroda",
+      "title": "Города Онлайн: чат-игра",
+      "storeUrl": "https://apps.apple.com/us/app/%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D1%87%D0%B0%D1%82-%D0%B8%D0%B3%D1%80%D0%B0/id6769050447",
+      "icon": "/app-stores/6769050447-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6769050447-screen-01.jpg",
+          "alt": "Города Онлайн: чат-игра — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6769050447-screen-02.jpg",
+          "alt": "Города Онлайн: чат-игра — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6769050447-screen-03.jpg",
+          "alt": "Города Онлайн: чат-игра — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6769050447-screen-04.jpg",
+          "alt": "Города Онлайн: чат-игра — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6769050447-screen-05.jpg",
+          "alt": "Города Онлайн: чат-игра — App Store screenshot 5"
+        }
+      ]
+    },
+    "6770205599": {
+      "id": "6770205599",
+      "bundleId": "com.enidev.slidepuzzle",
+      "title": "Slide Puzzle: 15 Tile Game",
+      "storeUrl": "https://apps.apple.com/us/app/slide-puzzle-15-tile-game/id6770205599",
+      "icon": "/app-stores/6770205599-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6770205599-screen-01.jpg",
+          "alt": "Slide Puzzle: 15 Tile Game — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6770205599-screen-02.jpg",
+          "alt": "Slide Puzzle: 15 Tile Game — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6770205599-screen-03.jpg",
+          "alt": "Slide Puzzle: 15 Tile Game — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6770205599-screen-04.jpg",
+          "alt": "Slide Puzzle: 15 Tile Game — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6770205599-screen-05.jpg",
+          "alt": "Slide Puzzle: 15 Tile Game — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6770205599-screen-06.jpg",
+          "alt": "Slide Puzzle: 15 Tile Game — App Store screenshot 6"
+        }
+      ]
+    },
+    "6771039438": {
+      "id": "6771039438",
+      "bundleId": "com.enidev.headphonetester",
+      "title": "Headphone Sound Check",
+      "storeUrl": "https://apps.apple.com/us/app/headphone-sound-check/id6771039438",
+      "icon": "/app-stores/6771039438-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6771039438-screen-01.jpg",
+          "alt": "Headphone Sound Check — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6771039438-screen-02.jpg",
+          "alt": "Headphone Sound Check — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6771039438-screen-03.jpg",
+          "alt": "Headphone Sound Check — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6771039438-screen-04.jpg",
+          "alt": "Headphone Sound Check — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6771039438-screen-05.jpg",
+          "alt": "Headphone Sound Check — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6771039438-screen-06.jpg",
+          "alt": "Headphone Sound Check — App Store screenshot 6"
+        }
+      ]
+    },
+    "6772222315": {
+      "id": "6772222315",
+      "bundleId": "com.enidev.tempora",
+      "title": "Clock Widgets: Flip & Digital",
+      "storeUrl": "https://apps.apple.com/us/app/clock-widgets-flip-digital/id6772222315",
+      "icon": "/app-stores/6772222315-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6772222315-screen-01.jpg",
+          "alt": "Clock Widgets: Flip & Digital — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6772222315-screen-02.jpg",
+          "alt": "Clock Widgets: Flip & Digital — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6772222315-screen-03.jpg",
+          "alt": "Clock Widgets: Flip & Digital — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6772222315-screen-04.jpg",
+          "alt": "Clock Widgets: Flip & Digital — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6772222315-screen-05.jpg",
+          "alt": "Clock Widgets: Flip & Digital — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6772222315-screen-06.jpg",
+          "alt": "Clock Widgets: Flip & Digital — App Store screenshot 6"
+        }
+      ]
+    },
+    "6772980224": {
+      "id": "6772980224",
+      "bundleId": "com.enidev.easyjigsaw",
+      "title": "Easy Jigsaw Puzzles",
+      "storeUrl": "https://apps.apple.com/us/app/easy-jigsaw-puzzles/id6772980224",
+      "icon": "/app-stores/6772980224-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6772980224-screen-01.jpg",
+          "alt": "Easy Jigsaw Puzzles — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6772980224-screen-02.jpg",
+          "alt": "Easy Jigsaw Puzzles — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6772980224-screen-03.jpg",
+          "alt": "Easy Jigsaw Puzzles — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6772980224-screen-04.jpg",
+          "alt": "Easy Jigsaw Puzzles — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6772980224-screen-05.jpg",
+          "alt": "Easy Jigsaw Puzzles — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6772980224-screen-06.jpg",
+          "alt": "Easy Jigsaw Puzzles — App Store screenshot 6"
+        },
+        {
+          "src": "/app-stores/6772980224-screen-07.jpg",
+          "alt": "Easy Jigsaw Puzzles — App Store screenshot 7"
+        }
+      ]
+    },
+    "6774131462": {
+      "id": "6774131462",
+      "bundleId": "com.enidev.wordspin",
+      "title": "WORDSPIN: Crossword Puzzle",
+      "storeUrl": "https://apps.apple.com/us/app/wordspin-crossword-puzzle/id6774131462",
+      "icon": "/app-stores/6774131462-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6774131462-screen-01.jpg",
+          "alt": "WORDSPIN: Crossword Puzzle — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6774131462-screen-02.jpg",
+          "alt": "WORDSPIN: Crossword Puzzle — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6774131462-screen-03.jpg",
+          "alt": "WORDSPIN: Crossword Puzzle — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6774131462-screen-04.jpg",
+          "alt": "WORDSPIN: Crossword Puzzle — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6774131462-screen-05.jpg",
+          "alt": "WORDSPIN: Crossword Puzzle — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6774131462-screen-06.jpg",
+          "alt": "WORDSPIN: Crossword Puzzle — App Store screenshot 6"
+        }
+      ]
+    },
+    "6775017077": {
+      "id": "6775017077",
+      "bundleId": "com.enidev.ropes",
+      "title": "Untangle Worms: Knot Puzzle",
+      "storeUrl": "https://apps.apple.com/us/app/untangle-worms-knot-puzzle/id6775017077",
+      "icon": "/app-stores/6775017077-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6775017077-screen-01.jpg",
+          "alt": "Untangle Worms: Knot Puzzle — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6775017077-screen-02.jpg",
+          "alt": "Untangle Worms: Knot Puzzle — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6775017077-screen-03.jpg",
+          "alt": "Untangle Worms: Knot Puzzle — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6775017077-screen-04.jpg",
+          "alt": "Untangle Worms: Knot Puzzle — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6775017077-screen-05.jpg",
+          "alt": "Untangle Worms: Knot Puzzle — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6775017077-screen-06.jpg",
+          "alt": "Untangle Worms: Knot Puzzle — App Store screenshot 6"
+        }
+      ]
+    },
+    "6775745201": {
+      "id": "6775745201",
+      "bundleId": "com.enidev.wordchain",
+      "title": "Word Chain Chat",
+      "storeUrl": "https://apps.apple.com/us/app/word-chain-chat/id6775745201",
+      "icon": "/app-stores/6775745201-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6775745201-screen-01.jpg",
+          "alt": "Word Chain Chat — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6775745201-screen-02.jpg",
+          "alt": "Word Chain Chat — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6775745201-screen-03.jpg",
+          "alt": "Word Chain Chat — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6775745201-screen-04.jpg",
+          "alt": "Word Chain Chat — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6775745201-screen-05.jpg",
+          "alt": "Word Chain Chat — App Store screenshot 5"
+        }
+      ]
+    },
+    "6777918234": {
+      "id": "6777918234",
+      "bundleId": "com.enidev.puzzlearrow",
+      "title": "Arrows Neon: Glow Puzzle",
+      "storeUrl": "https://apps.apple.com/us/app/arrows-neon-glow-puzzle/id6777918234",
+      "icon": "/app-stores/6777918234-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6777918234-screen-01.jpg",
+          "alt": "Arrows Neon: Glow Puzzle — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6777918234-screen-02.jpg",
+          "alt": "Arrows Neon: Glow Puzzle — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6777918234-screen-03.jpg",
+          "alt": "Arrows Neon: Glow Puzzle — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6777918234-screen-04.jpg",
+          "alt": "Arrows Neon: Glow Puzzle — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6777918234-screen-05.jpg",
+          "alt": "Arrows Neon: Glow Puzzle — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6777918234-screen-06.jpg",
+          "alt": "Arrows Neon: Glow Puzzle — App Store screenshot 6"
+        },
+        {
+          "src": "/app-stores/6777918234-screen-07.jpg",
+          "alt": "Arrows Neon: Glow Puzzle — App Store screenshot 7"
+        }
+      ]
+    },
+    "6778717993": {
+      "id": "6778717993",
+      "bundleId": "com.enidev.tapme",
+      "title": "Arrow Puzzle: Tap & Escape",
+      "storeUrl": "https://apps.apple.com/us/app/arrow-puzzle-tap-escape/id6778717993",
+      "icon": "/app-stores/6778717993-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6778717993-screen-01.jpg",
+          "alt": "Arrow Puzzle: Tap & Escape — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6778717993-screen-02.jpg",
+          "alt": "Arrow Puzzle: Tap & Escape — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6778717993-screen-03.jpg",
+          "alt": "Arrow Puzzle: Tap & Escape — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6778717993-screen-04.jpg",
+          "alt": "Arrow Puzzle: Tap & Escape — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6778717993-screen-05.jpg",
+          "alt": "Arrow Puzzle: Tap & Escape — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6778717993-screen-06.jpg",
+          "alt": "Arrow Puzzle: Tap & Escape — App Store screenshot 6"
+        }
+      ]
+    },
+    "6784132379": {
+      "id": "6784132379",
+      "bundleId": "com.enidev.coffeelines",
+      "title": "CoffeeLine: Perfect Pour",
+      "storeUrl": "https://apps.apple.com/us/app/coffeeline-perfect-pour/id6784132379",
+      "icon": "/app-stores/6784132379-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6784132379-screen-01.jpg",
+          "alt": "CoffeeLine: Perfect Pour — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6784132379-screen-02.jpg",
+          "alt": "CoffeeLine: Perfect Pour — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6784132379-screen-03.jpg",
+          "alt": "CoffeeLine: Perfect Pour — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6784132379-screen-04.jpg",
+          "alt": "CoffeeLine: Perfect Pour — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6784132379-screen-05.jpg",
+          "alt": "CoffeeLine: Perfect Pour — App Store screenshot 5"
+        }
+      ]
+    },
+    "6784570701": {
+      "id": "6784570701",
+      "bundleId": "com.enidev.kidsmath",
+      "title": "Kids Math: Count & Add",
+      "storeUrl": "https://apps.apple.com/us/app/kids-math-count-add/id6784570701",
+      "icon": "/app-stores/6784570701-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6784570701-screen-01.jpg",
+          "alt": "Kids Math: Count & Add — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6784570701-screen-02.jpg",
+          "alt": "Kids Math: Count & Add — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6784570701-screen-03.jpg",
+          "alt": "Kids Math: Count & Add — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6784570701-screen-04.jpg",
+          "alt": "Kids Math: Count & Add — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6784570701-screen-05.jpg",
+          "alt": "Kids Math: Count & Add — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6784570701-screen-06.jpg",
+          "alt": "Kids Math: Count & Add — App Store screenshot 6"
+        }
+      ]
+    },
+    "6787460650": {
+      "id": "6787460650",
+      "bundleId": "com.enidev.lullaby",
+      "title": "Lullaby Luno: Baby Sleep",
+      "storeUrl": "https://apps.apple.com/us/app/lullaby-luno-baby-sleep/id6787460650",
+      "icon": "/app-stores/6787460650-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6787460650-screen-01.jpg",
+          "alt": "Lullaby Luno: Baby Sleep — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6787460650-screen-02.jpg",
+          "alt": "Lullaby Luno: Baby Sleep — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6787460650-screen-03.jpg",
+          "alt": "Lullaby Luno: Baby Sleep — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6787460650-screen-04.jpg",
+          "alt": "Lullaby Luno: Baby Sleep — App Store screenshot 4"
+        }
+      ]
+    },
+    "6791539934": {
+      "id": "6791539934",
+      "bundleId": "com.enidev.altimetr",
+      "title": "Altimeter & Peak Finder: VERT",
+      "storeUrl": "https://apps.apple.com/us/app/altimeter-peak-finder-vert/id6791539934",
+      "icon": "/app-stores/6791539934-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6791539934-screen-01.jpg",
+          "alt": "Altimeter & Peak Finder: VERT — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6791539934-screen-02.jpg",
+          "alt": "Altimeter & Peak Finder: VERT — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6791539934-screen-03.jpg",
+          "alt": "Altimeter & Peak Finder: VERT — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6791539934-screen-04.jpg",
+          "alt": "Altimeter & Peak Finder: VERT — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6791539934-screen-05.jpg",
+          "alt": "Altimeter & Peak Finder: VERT — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6791539934-screen-06.jpg",
+          "alt": "Altimeter & Peak Finder: VERT — App Store screenshot 6"
+        },
+        {
+          "src": "/app-stores/6791539934-screen-07.jpg",
+          "alt": "Altimeter & Peak Finder: VERT — App Store screenshot 7"
+        },
+        {
+          "src": "/app-stores/6791539934-screen-08.jpg",
+          "alt": "Altimeter & Peak Finder: VERT — App Store screenshot 8"
+        },
+        {
+          "src": "/app-stores/6791539934-screen-09.jpg",
+          "alt": "Altimeter & Peak Finder: VERT — App Store screenshot 9"
+        },
+        {
+          "src": "/app-stores/6791539934-screen-10.jpg",
+          "alt": "Altimeter & Peak Finder: VERT — App Store screenshot 10"
+        }
+      ]
+    },
+    "6792751719": {
+      "id": "6792751719",
+      "bundleId": "com.enidev.gribnik",
+      "title": "MushTrail: Forest Navigator",
+      "storeUrl": "https://apps.apple.com/us/app/mushtrail-forest-navigator/id6792751719",
+      "icon": "/app-stores/6792751719-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6792751719-screen-01.jpg",
+          "alt": "MushTrail: Forest Navigator — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6792751719-screen-02.jpg",
+          "alt": "MushTrail: Forest Navigator — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6792751719-screen-03.jpg",
+          "alt": "MushTrail: Forest Navigator — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6792751719-screen-04.jpg",
+          "alt": "MushTrail: Forest Navigator — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6792751719-screen-05.jpg",
+          "alt": "MushTrail: Forest Navigator — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6792751719-screen-06.jpg",
+          "alt": "MushTrail: Forest Navigator — App Store screenshot 6"
+        },
+        {
+          "src": "/app-stores/6792751719-screen-07.jpg",
+          "alt": "MushTrail: Forest Navigator — App Store screenshot 7"
+        },
+        {
+          "src": "/app-stores/6792751719-screen-08.jpg",
+          "alt": "MushTrail: Forest Navigator — App Store screenshot 8"
+        }
+      ]
+    },
+    "6823175678": {
+      "id": "6823175678",
+      "bundleId": "com.enidev.sawmillplanner",
+      "title": "Sawmill Planner: Cut Plans",
+      "storeUrl": "https://apps.apple.com/us/app/sawmill-planner-cut-plans/id6823175678",
+      "icon": "/app-stores/6823175678-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6823175678-screen-01.jpg",
+          "alt": "Sawmill Planner: Cut Plans — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6823175678-screen-02.jpg",
+          "alt": "Sawmill Planner: Cut Plans — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6823175678-screen-03.jpg",
+          "alt": "Sawmill Planner: Cut Plans — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6823175678-screen-04.jpg",
+          "alt": "Sawmill Planner: Cut Plans — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6823175678-screen-05.jpg",
+          "alt": "Sawmill Planner: Cut Plans — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6823175678-screen-06.jpg",
+          "alt": "Sawmill Planner: Cut Plans — App Store screenshot 6"
+        }
+      ]
+    },
+    "6823906120": {
+      "id": "6823906120",
+      "bundleId": "com.enidev.easygymlog",
+      "title": "EasyLog for Gym",
+      "storeUrl": "https://apps.apple.com/us/app/easylog-for-gym/id6823906120",
+      "icon": "/app-stores/6823906120-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6823906120-screen-01.jpg",
+          "alt": "EasyLog for Gym — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6823906120-screen-02.jpg",
+          "alt": "EasyLog for Gym — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6823906120-screen-03.jpg",
+          "alt": "EasyLog for Gym — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6823906120-screen-04.jpg",
+          "alt": "EasyLog for Gym — App Store screenshot 4"
+        },
+        {
+          "src": "/app-stores/6823906120-screen-05.jpg",
+          "alt": "EasyLog for Gym — App Store screenshot 5"
+        },
+        {
+          "src": "/app-stores/6823906120-screen-06.jpg",
+          "alt": "EasyLog for Gym — App Store screenshot 6"
+        },
+        {
+          "src": "/app-stores/6823906120-screen-07.jpg",
+          "alt": "EasyLog for Gym — App Store screenshot 7"
+        }
+      ]
+    },
+    "6803855914": {
+      "id": "6803855914",
+      "bundleId": "com.enidev.kreis",
+      "title": "Kreis: Private Photo Groups",
+      "storeUrl": "https://apps.apple.com/us/app/kreis-private-photo-groups/id6803855914",
+      "icon": "/app-stores/6803855914-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/6803855914-screen-01.jpg",
+          "alt": "Kreis: Private Photo Groups — App Store screenshot 1"
+        },
+        {
+          "src": "/app-stores/6803855914-screen-02.jpg",
+          "alt": "Kreis: Private Photo Groups — App Store screenshot 2"
+        },
+        {
+          "src": "/app-stores/6803855914-screen-03.jpg",
+          "alt": "Kreis: Private Photo Groups — App Store screenshot 3"
+        },
+        {
+          "src": "/app-stores/6803855914-screen-04.jpg",
+          "alt": "Kreis: Private Photo Groups — App Store screenshot 4"
+        }
+      ]
+    },
+    "com.enidev.mathcrossword": {
+      "bundleId": "com.enidev.mathcrossword",
+      "title": "Math Crossword Puzzles",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.enidev.mathcrossword&hl=en&gl=US",
+      "icon": "/app-stores/com.enidev.mathcrossword-icon.jpg",
+      "images": [
+        {
+          "src": "/app-stores/com.enidev.mathcrossword-screen-01.jpg",
+          "alt": "Math Crossword Puzzles — Google Play screenshot 1"
+        },
+        {
+          "src": "/app-stores/com.enidev.mathcrossword-screen-02.jpg",
+          "alt": "Math Crossword Puzzles — Google Play screenshot 2"
+        },
+        {
+          "src": "/app-stores/com.enidev.mathcrossword-screen-03.jpg",
+          "alt": "Math Crossword Puzzles — Google Play screenshot 3"
+        },
+        {
+          "src": "/app-stores/com.enidev.mathcrossword-screen-04.jpg",
+          "alt": "Math Crossword Puzzles — Google Play screenshot 4"
+        },
+        {
+          "src": "/app-stores/com.enidev.mathcrossword-screen-05.jpg",
+          "alt": "Math Crossword Puzzles — Google Play screenshot 5"
+        },
+        {
+          "src": "/app-stores/com.enidev.mathcrossword-screen-06.jpg",
+          "alt": "Math Crossword Puzzles — Google Play screenshot 6"
+        }
+      ]
+    }
+  }
+}
