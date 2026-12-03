@@ -1941,6 +1941,7 @@ export const projects = [
   },
   {
     name: "PuzzleFree.game",
+    catalogGroup: "games",
     category: "Mobile app / web product",
     period: "2026",
     role: "Co-founder & Product Lead",
@@ -2006,6 +2007,7 @@ export const projects = [
   },
   {
     name: "Kids Jigsaw Puzzles: Toddler",
+    catalogGroup: "games",
     category: "Kids mobile product",
     period: "2026",
     role: "Co-founder & Product Lead",
@@ -4316,8 +4318,8 @@ function Projects({ strings, locale }) {
   const filters = locale === "de"
     ? [["all", "Alle"], ["apps", "Apps"], ["games", "Spiele"], ["garmin", "Garmin"]]
     : [["all", "All"], ["apps", "Apps"], ["games", "Games"], ["garmin", "Garmin"]];
-  const groupFor = (item) => item.watchFaces ? "garmin"
-    : /game|puzzle|coloring|creative|kids math/i.test(item.category) ? "games" : "apps";
+  const groupFor = (item) => item.catalogGroup || (item.watchFaces ? "garmin"
+    : /game|puzzle|coloring|creative|kids math/i.test(item.category) ? "games" : "apps");
   const whmcsProject = projects.find((project) => project.name === "WHMCS migration / optimization");
   const featuredProjects = projects.filter((project) => project.name !== "WHMCS migration / optimization");
   const getProjectCardSummary = (project) => project.cardSummary || getFirstSentence(project.summary);
