@@ -477,7 +477,7 @@ const copy = {
     projectsEyebrow: "Selected Work",
     projectsTitle: "Product work, launches, and store presence in one view.",
     projectsIntro:
-      "A compact catalog of larger product work and smaller publishing launches, with the role made explicit on every card.",
+      "Explore apps, games, and Garmin watch faces. Open a project for screenshots, details, and my role.",
     helpEyebrow: "What I help teams do",
     helpTitle: "When product work gets messy, I help teams find the next right move.",
     helpIntro:
@@ -594,7 +594,7 @@ const copy = {
     projectsEyebrow: "Ausgewählte Projekte",
     projectsTitle: "Produktarbeit, Launches und Store-Präsenz in einer Übersicht.",
     projectsIntro:
-      "Ein kompakter Katalog aus größeren Produktprojekten und kleineren Publishing-Launches, bei dem meine Rolle auf jeder Karte klar sichtbar ist.",
+      "Apps, Spiele und Garmin-Zifferblätter entdecken. Screenshots, Details und meine Rolle findest du auf der jeweiligen Projektseite.",
     helpEyebrow: "Wobei ich Teams unterstütze",
     helpTitle: "Wenn Produktarbeit unübersichtlich wird, helfe ich Teams, den nächsten richtigen Schritt zu finden.",
     helpIntro:
@@ -4312,6 +4312,12 @@ function About({ strings, locale }) {
 }
 
 function Projects({ strings, locale }) {
+  const [activeFilter, setActiveFilter] = useState("all");
+  const filters = locale === "de"
+    ? [["all", "Alle"], ["apps", "Apps"], ["games", "Spiele"], ["garmin", "Garmin"]]
+    : [["all", "All"], ["apps", "Apps"], ["games", "Games"], ["garmin", "Garmin"]];
+  const groupFor = (item) => item.watchFaces ? "garmin"
+    : /game|puzzle|coloring|creative|kids math/i.test(item.category) ? "games" : "apps";
   const whmcsProject = projects.find((project) => project.name === "WHMCS migration / optimization");
   const featuredProjects = projects.filter((project) => project.name !== "WHMCS migration / optimization");
   const getProjectCardSummary = (project) => project.cardSummary || getFirstSentence(project.summary);
@@ -4321,6 +4327,7 @@ function Projects({ strings, locale }) {
     .filter((game) => game.isDraft)
     .map((game) => ({
       name: game.title,
+      group: "games",
       category: localizeCategory(game.category, locale),
       period: strings.comingSoonPeriod,
       role: strings.launchPreparation,
@@ -4342,6 +4349,7 @@ function Projects({ strings, locale }) {
     ...draftGameItem,
       ...featuredProjects.map((project) => ({
         ...project,
+        group: groupFor(project),
         category: localizeCategory(project.category, locale),
         role: localizeRole(project.role, locale),
         summary: getProjectCardSummary(project),
@@ -4355,6 +4363,7 @@ function Projects({ strings, locale }) {
       })),
     ...storeLaunches.map((item) => ({
       name: item.title,
+      group: groupFor(item),
       mobileComingSoon: item.mobileComingSoon,
       category: localizeCategory(item.category, locale),
       period: item.period,
@@ -4379,6 +4388,7 @@ function Projects({ strings, locale }) {
       ? [
           {
             ...whmcsProject,
+            group: "other",
             category: localizeCategory(whmcsProject.category, locale),
             role: localizeRole(whmcsProject.role, locale),
             summary: getProjectCardSummary(whmcsProject),
@@ -4394,6 +4404,8 @@ function Projects({ strings, locale }) {
       : []),
   ];
 
+  const visibleCount = workItems.filter((item) => activeFilter === "all" || item.group === activeFilter).length;
+
   return (
     <Section
       id="projects"
@@ -4401,12 +4413,28 @@ function Projects({ strings, locale }) {
       title={strings.projectsTitle}
       intro={strings.projectsIntro}
     >
+      <div className="project-filter-bar">
+        <div className="project-filters" role="group" aria-label={locale === "de" ? "Projekte filtern" : "Filter projects"}>
+          {filters.map(([value, label]) => (
+            <button type="button" key={value} aria-pressed={activeFilter === value}
+              onClick={() => setActiveFilter(value)}>
+              {label}
+            </button>
+          ))}
+        </div>
+        <span className="project-filter-count" role="status" aria-live="polite">
+          {visibleCount}{" "}
+          {locale === "de" ? (visibleCount === 1 ? "Projekt" : "Projekte") : (visibleCount === 1 ? "project" : "projects")}
+        </span>
+      </div>
       <div className="project-stack">
         {workItems.map((project, index) => (
           <article
             className={`project-card project-card-compact reveal ${project.featured ? "is-featured" : ""} ${
               project.type === "launch" ? "project-card-launch" : ""
             } ${project.hideThumbnail ? "project-card-no-thumb" : ""} ${project.isDraft ? "project-card-draft" : ""}`}
+            hidden={activeFilter !== "all" && project.group !== activeFilter}
+            data-project-group={project.group}
             key={project.name}
             role="link"
             tabIndex={0}
@@ -4431,23 +4459,12 @@ function Projects({ strings, locale }) {
                 {project.period ? <span className="project-period">{project.period}</span> : null}
               </div>
               <h3>{project.name}</h3>
-              {project.tags?.length ? (
-                <div className="project-tags" aria-label={`${project.name} focus tags`}>
-                  {project.tags.map((tag) => (
-                    <span key={tag}>{tag}</span>
-                  ))}
-                </div>
-              ) : null}
               <p>{project.summary}</p>
               {project.mobileComingSoon ? <p className="launch-soon">iOS &amp; Android — {strings.comingSoon}</p> : null}
 
-              <div className="project-compact-meta">
-                <span>{project.role}</span>
-                <span>{project.impact[0]}</span>
-              </div>
               {project.links?.length ? (
                 <div className="project-links">
-                  {project.links.map((link) => (
+                  {project.links.filter((link, index) => index === 0 || /apps\.apple\.com|play\.google\.com|apps\.garmin\.com\/apps\//.test(link.href)).map((link) => (
                     <a
                       href={normalizeLocalizedHref(link.href, locale)}
                       key={link.href}
